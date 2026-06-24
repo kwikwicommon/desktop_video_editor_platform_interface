@@ -1,4 +1,3 @@
-
 import 'package:desktop_video_editor_platform_interface/desktop_video_editor_platform_interface.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';

@@ -38,6 +38,5 @@ class VideoExportProgress {
   }
 }
 
-typedef VideoExportProgressCallback = void Function(
-  VideoExportProgress progress,
-);
+typedef VideoExportProgressCallback =
+    void Function(VideoExportProgress progress);
